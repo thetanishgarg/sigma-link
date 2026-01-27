@@ -6,7 +6,7 @@ import styles from './PublicProfile.module.css';
 import {
     InstagramIcon, YouTubeIcon, TikTokIcon, SpotifyIcon,
     PinterestIcon, FacebookIcon, TwitterIcon, LinkIcon,
-    WhatsAppIcon, SnapchatIcon
+    WhatsAppIcon, SnapchatIcon, EmailIcon
 } from '../components/Icons';
 
 // Platform icon mapping with colors
@@ -20,6 +20,8 @@ const PLATFORM_CONFIG = {
     spotify: { Icon: SpotifyIcon, color: '#1DB954', bg: '#1DB954' },
     pinterest: { Icon: PinterestIcon, color: '#E60023', bg: '#E60023' },
     whatsapp: { Icon: WhatsAppIcon, color: '#25D366', bg: '#25D366' },
+    email: { Icon: EmailIcon, color: '#EA4335', bg: '#EA4335' },
+    newsletter: { Icon: EmailIcon, color: '#F4B400', bg: '#F4B400' },
     default: { Icon: LinkIcon, color: '#8B5CF6', bg: '#8B5CF6' },
 };
 
@@ -69,6 +71,7 @@ const detectPlatform = (url = '', label = '') => {
     if (lowerUrl.includes('spotify.com') || lowerLabel === 'spotify') return 'spotify';
     if (lowerUrl.includes('pinterest.com') || lowerLabel === 'pinterest') return 'pinterest';
     if (lowerUrl.includes('wa.me') || lowerUrl.includes('whatsapp.com') || lowerLabel === 'whatsapp') return 'whatsapp';
+    if (lowerUrl.includes('newsletter.com') || lowerLabel.includes('newsletter') || lowerLabel.includes('email')) return 'newsletter';
     return 'default';
 };
 

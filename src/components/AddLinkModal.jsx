@@ -103,7 +103,7 @@ const AddLinkModal = ({ isOpen, onClose, onAdd }) => {
                                             <p>Collect payments</p>
                                         </div>
                                     </div>
-                                    <div className={styles.appCard} onClick={() => { onAdd({ title: 'Join Newsletter', url: 'https://newsletter.com', type: 'lead_capture' }); onClose(); }}>
+                                    <div className={styles.appCard} onClick={() => { onAdd({ title: 'Newsletter', url: 'https://newsletter.com', type: 'lead_capture' }); onClose(); }}>
                                         <div className={styles.appCardImage} style={{ background: '#f5f5f5' }}>📧</div>
                                         <div className={styles.appCardInfo}>
                                             <h4>Newsletter</h4>

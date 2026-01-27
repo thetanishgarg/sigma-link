@@ -32,6 +32,7 @@ const PLATFORM_CONFIG = {
     threads: { Icon: ThreadsIcon, bg: '#000' },
     website: { Icon: LinkIcon, bg: '#8B5CF6' },
     email: { Icon: EmailIcon, bg: '#EA4335' },
+    newsletter: { Icon: EmailIcon, bg: '#F4B400' },
 };
 
 const FONTS = {
@@ -316,7 +317,7 @@ const MobilePreview = ({ userData }) => {
                         {/* Links Section */}
                         <div className={styles.linksContainer} style={{ gap: `${spacing.vertical}px` }}>
                             {combinedLinks.filter(l => l.enabled).map((link, index) => {
-                                const platform = link.title?.toLowerCase() || 'default';
+                                const platform = link.title?.toLowerCase() || (link.type === 'lead_capture' ? 'newsletter' : 'default');
                                 const config = PLATFORM_CONFIG[platform] || PLATFORM_CONFIG.website;
                                 const Icon = config?.Icon || LinkIcon;
                                 const linkKey = link.id || `link-${index}`;

@@ -44,6 +44,8 @@ const PLATFORM_ICONS = {
     twitter: TwitterIcon,
     website: LinkIcon,
     email: EmailIcon,
+    newsletter: EmailIcon,
+    'join newsletter': EmailIcon,
 };
 
 /**
