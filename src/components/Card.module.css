@@ -1,0 +1,8 @@
+.card {
+  background: white; /* Default to white/translucent? */
+  border-radius: var(--radius-lg); /* 12px or more? */
+  box-shadow: var(--shadow-md);
+  /* The image shows a very distinct glassmorphism or solid color depending on the card type */
+  /* For the profile card it looks like a solid color card on top of the phone? */
+  /* Actually, the phone itself is a card/container */
+}

@@ -1,0 +1,413 @@
+.networkingLayout {
+    padding: 2rem;
+}
+
+.contentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mainSection {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+}
+
+.searchBar {
+    position: relative;
+    width: 320px;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.searchBar input {
+    width: 100%;
+    padding: 0.8rem 1rem 0.8rem 2.8rem;
+    border: 1px solid #333;
+    border-radius: 40px;
+    font-size: 1rem;
+    background: #1a1a1a;
+    transition: all 0.2s;
+}
+
+.searchBar input:focus {
+    outline: none;
+    border-color: #8129d9;
+    box-shadow: 0 0 0 4px rgba(129, 41, 217, 0.1);
+}
+
+.communityGrid {
+    display: flex;
+    gap: 2rem;
+}
+
+.gridSection {
+    flex: 1;
+}
+
+.gridSection h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.userGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.userCard {
+    background: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 24px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    transition: all 0.2s;
+}
+
+.userCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border-color: #8129d9;
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.linkBtn {
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.linkBtn.linked {
+    background: #f0f0f0;
+    color: #ffffff;
+}
+
+.userInfo {
+    flex: 1;
+}
+
+.name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+}
+
+.username {
+    font-size: 0.9rem;
+    color: #8129d9;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.bio {
+    font-size: 0.9rem;
+    color: #a1a1aa;
+    line-height: 1.5;
+}
+
+.cardFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.mutuals {
+    font-size: 0.8rem;
+    color: #999;
+    font-weight: 600;
+}
+
+.msgBtn {
+    background: transparent;
+    border: 1px solid #333;
+    padding: 0.4rem 1rem;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.msgBtn:hover {
+    background: #000;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.sidebarSection h3 {
+    font-size: 1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #a1a1aa;
+    margin-bottom: 1.5rem;
+}
+
+.statCard {
+    background: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 24px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.statItem {
+    display: flex;
+    flex-direction: column;
+}
+
+.statNum {
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.statLabel {
+    font-size: 0.85rem;
+    color: #a1a1aa;
+    font-weight: 600;
+}
+
+.suggestionList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.suggestionItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.suggestionItem img {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+}
+
+.suggestionInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.sName {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.sUsername {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.sLinkBtn {
+    background: transparent;
+    border: none;
+    color: #8129d9;
+    font-weight: 800;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.seeAllBtn {
+    width: 100%;
+    padding: 0.75rem;
+    background: #000;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    color: #a1a1aa;
+    cursor: pointer;
+}
+
+.emptyText {
+    font-size: 0.9rem;
+    color: #999;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 3rem;
+    color: #a1a1aa;
+}
+
+@media (max-width: 1000px) {
+    .communityGrid {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        order: -1;
+    }
+}
+
+.msgOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.msgModal {
+    background: #1a1a1a;
+    width: 400px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.msgHeader {
+    padding: 1.25rem;
+    background: #1a1a1a;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.msgUserInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.msgUserInfo img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+.msgUserInfo h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.msgUserInfo span {
+    font-size: 0.75rem;
+    color: #43E55E;
+}
+
+.closeMsg {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.msgThread {
+    flex: 1;
+    padding: 1.5rem;
+    background: #000;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.msgBubble {
+    background: #1a1a1a;
+    padding: 0.75rem 1rem;
+    border-radius: 14px;
+    border-bottom-left-radius: 2px;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    max-width: 80%;
+}
+
+.msgInputArea {
+    padding: 1rem;
+    display: flex;
+    gap: 0.75rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.msgInputArea input {
+    flex: 1;
+    border: 1px solid #333;
+    padding: 0.75rem;
+    border-radius: 12px;
+    outline: none;
+}
+
+.msgInputArea button {
+    background: #8129d9;
+    color: #fff;
+    border: none;
+    padding: 0 1.25rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+}

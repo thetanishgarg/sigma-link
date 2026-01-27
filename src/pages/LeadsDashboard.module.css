@@ -1,0 +1,132 @@
+.leadsLayout {
+    padding: 0;
+}
+
+.contentWrapper {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #a1a1aa;
+}
+
+.exportBtn {
+    background: #333;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.9rem;
+}
+
+.exportBtn:hover {
+    background: #444;
+    border-color: #555;
+}
+
+.exportBtn:active {
+    transform: scale(0.98);
+}
+
+.statsRow {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.statCard {
+    background: #1a1a1a;
+    padding: 1.5rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    max-width: 250px;
+}
+
+.statLabel {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #a1a1aa;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.statValue {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.leadsTableContainer {
+    background: #1a1a1a;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    margin-top: 1rem;
+}
+
+.tableHeader {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1fr;
+    padding: 1rem 1.5rem;
+    background: #252525;
+    font-weight: 700;
+    color: #a1a1aa;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tableRow {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1fr;
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid #333;
+    align-items: center;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.tableRow:hover {
+    background: #222;
+}
+
+.leadEmail {
+    color: #ffffff;
+}
+
+.leadName {
+    color: #333;
+}
+
+.leadDate {
+    color: #a1a1aa;
+    font-size: 0.9rem;
+}
+
+.leadSource {
+    background: #f0f0f0;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    width: fit-content;
+}

@@ -1,0 +1,22 @@
+.wrapper {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #1A1A1A; /* Dark background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.wrapper:hover {
+  transform: scale(1.1);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}

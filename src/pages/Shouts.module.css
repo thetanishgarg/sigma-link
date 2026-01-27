@@ -1,0 +1,247 @@
+.shoutsLayout {
+    padding: 0;
+}
+
+.contentWrapper {
+    display: flex;
+    padding: 2rem;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.creationHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.aiGeneration {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #1a1a1a;
+    padding: 0.5rem 1rem;
+    border-radius: 40px;
+    border: 1px solid #333;
+}
+
+.aiLabel {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #a1a1aa;
+    text-transform: uppercase;
+}
+
+.aiModes {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.aiModes button {
+    background: #252525;
+    border: 1px solid #333;
+    padding: 2px 10px;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.aiModes button:hover {
+    border-color: #8129d9;
+    color: #8129d9;
+}
+
+.creationSection {
+    flex: 1;
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    height: fit-content;
+    position: sticky;
+    top: 2rem;
+    border: 1px solid #333;
+}
+
+.shoutForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.typeSelector {
+    display: flex;
+    gap: 0.5rem;
+    background: #252525;
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.typeSelector button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #a1a1aa;
+}
+
+.typeSelector button.active {
+    background: #333;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.shoutInput {
+    min-height: 150px;
+    padding: 1rem;
+    background: #1a1a1a;
+    color: #fff;
+    border: 2px solid #333;
+    border-radius: 16px;
+    font-size: 1.1rem;
+    resize: none;
+    font-family: inherit;
+}
+
+.shoutInput:focus {
+    outline: none;
+    border-color: #43E55E;
+}
+
+.shoutOptions {
+    display: flex;
+    gap: 1rem;
+}
+
+.option {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.option label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #a1a1aa;
+}
+
+.option select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: #252525;
+    color: #fff;
+    font-weight: 600;
+}
+
+.shoutBtn {
+    background: #43E55E;
+    color: #000;
+    border: none;
+    padding: 1rem;
+    border-radius: 16px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.shoutBtn:active {
+    transform: scale(0.98);
+}
+
+.feedSection {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.feedHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.feedTabs {
+    display: flex;
+    gap: 1rem;
+}
+
+.feedTabs button {
+    border: none;
+    background: transparent;
+    font-weight: 700;
+    color: #a1a1aa;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.feedTabs button.active {
+    color: #ffffff;
+    border-bottom: 2px solid #43E55E;
+}
+
+.shoutList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.shoutCard {
+    background: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+}
+
+.shoutHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.shoutUser {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.shoutTime {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.shoutText {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.shoutFooter {
+    display: flex;
+    gap: 1.5rem;
+    border-top: 1px solid #333;
+    padding-top: 1rem;
+}
+
+.actionBtn {
+    background: transparent;
+    border: none;
+    font-weight: 600;
+    color: #a1a1aa;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.actionBtn:hover {
+    color: #43E55E;
+}

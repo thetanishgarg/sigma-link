@@ -1,0 +1,398 @@
+.card {
+    background: #1a1a1a;
+    border-radius: 20px;
+    padding: 1.25rem;
+    display: flex;
+    gap: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+    user-select: none;
+    position: relative;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.featuredCard {
+    border-color: #333;
+    padding-bottom: 2rem;
+}
+
+.dragHandle {
+    color: #666;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    padding-top: 0.25rem;
+}
+
+.moveBtn {
+    background: transparent;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 0.7rem;
+    padding: 2px;
+    transition: color 0.2s;
+}
+
+.moveBtn:hover:not(:disabled) {
+    color: #ffffff;
+}
+
+.moveBtn:disabled {
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+
+.dots {
+    line-height: 1;
+    font-size: 1.2rem;
+}
+
+.cardContent {
+    flex: 1;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.infoSection {
+    flex: 1;
+}
+
+.titleRow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.label {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.urlRow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.urlText {
+    font-size: 0.9rem;
+    color: #a1a1aa;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 200px;
+}
+
+.inlineEditBtn {
+    background: none;
+    border: none;
+    font-size: 0.8rem;
+    color: #666;
+    cursor: pointer;
+    padding: 0;
+}
+
+.cardToolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toolsList {
+    display: flex;
+    gap: 1rem;
+    color: #666;
+}
+
+.toolItem {
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.hasThumbnail {
+    color: #22c55e;
+}
+
+.toolItem:hover {
+    color: #ffffff;
+}
+
+.clicksCount {
+    font-size: 0.8rem;
+    color: #a1a1aa;
+}
+
+.previewColumn {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.thumbnailPreview {
+    width: 64px;
+    height: 64px;
+    background: #333;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.thumbnailPreview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.actionsSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    min-width: 60px;
+}
+
+.topRow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    position: relative;
+}
+
+.settingsOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.settingsModal {
+    background: #1a1a1a;
+    width: 380px;
+    padding: 2rem;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    color: #fff;
+}
+
+.settingsModal h3 {
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.settingField {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.settingField label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #a1a1aa;
+}
+
+.settingInputRow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.settingInputRow input {
+    flex: 1;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #333;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    background: #000;
+    color: #fff;
+}
+
+.activeLabel {
+    background: #fdf8ff;
+    color: #8129d9;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+.saveSettingsBtn {
+    background: #22c55e;
+    color: #000;
+    border: none;
+    padding: 0.75rem;
+    border-radius: 40px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.menuWrapper {
+    position: relative;
+}
+
+.moreActionsBtn {
+    background: #333;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.25rem;
+    color: #999;
+    transition: all 0.2s;
+}
+
+.moreActionsBtn:hover {
+    background: #444;
+    color: #fff;
+}
+
+.contextMenu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    padding: 0.5rem;
+    z-index: 100;
+    min-width: 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    border: 1px solid #333;
+    margin-top: 0.5rem;
+}
+
+.contextMenu button {
+    background: transparent;
+    border: none;
+    padding: 0.6rem 1rem;
+    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s;
+    color: #fff;
+}
+
+.contextMenu button:hover {
+    background: #333;
+}
+
+.shareIconBtn {
+    background: transparent;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    opacity: 0.4;
+    color: #fff;
+}
+
+.shareIconBtn:hover {
+    opacity: 1;
+}
+
+.footerActions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: auto;
+}
+
+.trashBtn,
+.archiveBtn {
+    background: transparent;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    opacity: 0.4;
+    transition: all 0.2s;
+    color: #fff;
+}
+
+.trashBtn:hover {
+    opacity: 1;
+    color: #ff4d4d;
+}
+
+.archiveBtn:hover {
+    opacity: 1;
+    color: #8129d9;
+}
+
+/* Toggle Switch */
+.toggleSwitch {
+    width: 44px;
+    height: 24px;
+    background: #333;
+    border-radius: 24px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.2s;
+    border: 1px solid #444;
+}
+
+.toggleOn {
+    background: #22c55e;
+    border-color: #22c55e;
+}
+
+.toggleKnob {
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.featuredBadge {
+    font-size: 0.7rem;
+    background: #e9e5ff;
+    color: #8129d9;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.thumbnailPlaceholder {
+    width: 64px;
+    height: 64px;
+    background: #fafafa;
+    border: 1px dashed #ddd;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: #bbb;
+    text-align: center;
+}

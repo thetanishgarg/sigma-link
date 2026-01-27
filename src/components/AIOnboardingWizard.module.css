@@ -1,0 +1,172 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal {
+    background: #fff;
+    width: 500px;
+    max-width: 90%;
+    border-radius: 32px;
+    padding: 2.5rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.progressBar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: #f0f0f0;
+}
+
+.progressFill {
+    height: 100%;
+    background: linear-gradient(90deg, #43E55E, #00D2FF);
+    transition: width 0.3s ease;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.aiIcon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.closeBtn {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.content {
+    min-height: 200px;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.step h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.step input, .step select {
+    padding: 1rem;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    width: 100%;
+}
+
+.goalGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.goalBtn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.25rem;
+    background: #fcfcfc;
+    border: 1px solid #f0f0f0;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.goalBtn:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.activeGoal {
+    border-color: #8129d9;
+    background: rgba(129, 41, 217, 0.05);
+}
+
+.goalIcon {
+    font-size: 1.5rem;
+}
+
+.nextBtn, .generateBtn, .finishBtn {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.generateBtn {
+    background: #8129d9;
+}
+
+.nextBtn:disabled, .generateBtn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.finalStep {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    animation: bounceIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes bounceIn {
+    0% { transform: scale(0.3); opacity: 0; }
+    50% { transform: scale(1.05); opacity: 1; }
+    70% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+.successIcon {
+    font-size: 4rem;
+}
+
+.finalStep p {
+    color: #666;
+    line-height: 1.6;
+}

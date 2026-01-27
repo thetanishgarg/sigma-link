@@ -1,0 +1,446 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5000;
+    backdrop-filter: blur(4px);
+    padding: 1rem;
+}
+
+.modal {
+    background: #fff;
+    width: 100%;
+    max-width: 480px;
+    height: 600px;
+    max-height: 85vh;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    animation: modalPop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+@keyframes modalPop {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    z-index: 10;
+}
+
+.header h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.closeBtn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #f5f5f5;
+    border: none;
+    font-size: 1.3rem;
+    color: #666;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scrollContent {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.intro {
+    padding: 1.25rem 1.5rem;
+}
+
+.intro p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.iconsList {
+    flex: 1;
+    padding: 0 1rem;
+}
+
+.iconRow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    transition: background 0.2s;
+}
+
+.iconRow:hover {
+    background: #fcfcfc;
+}
+
+.iconRow.dragging {
+    opacity: 0.5;
+    background: #f5f5f5;
+}
+
+.dragHandle {
+    color: #ccc;
+    cursor: grab;
+    font-size: 1.1rem;
+    width: 24px;
+    text-align: center;
+}
+
+.iconInfo {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.iconBox {
+    width: 40px;
+    height: 40px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.platformName {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.rowActions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.editBtn {
+    background: transparent;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    opacity: 0.4;
+    transition: opacity 0.2s;
+}
+
+.editBtn:hover {
+    opacity: 1;
+}
+
+.emptyState {
+    padding: 3rem;
+    text-align: center;
+    color: #999;
+}
+
+.emptyIcon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.divider {
+    height: 1px;
+    background: #f0f0f0;
+    margin: 1.5rem;
+}
+
+.positionSection {
+    padding: 0 1.5rem 2rem;
+}
+
+.positionSection h3 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1a1a1a;
+}
+
+.positionSelector {
+    display: flex;
+    gap: 1rem;
+}
+
+.posBtn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    background: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.posBtn.active {
+    border-color: #1a1a1a;
+    background: #fcfcfc;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.posIcon {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+.posBtn.active .posIcon {
+    color: #1a1a1a;
+}
+
+/* Toggle Switch */
+.toggle {
+    position: relative;
+    width: 44px;
+    height: 24px;
+}
+
+.toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #e5e5e5;
+    border-radius: 24px;
+    transition: 0.3s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px; width: 18px;
+    left: 3px; bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.toggle input:checked + .slider {
+    background: #43e55e;
+}
+
+.toggle input:checked + .slider:before {
+    transform: translateX(20px);
+}
+
+.footer {
+    display: flex;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    background: #fff;
+    border-top: 1px solid #f0f0f0;
+}
+
+.analyticsBtn {
+    flex: 1;
+    padding: 0.85rem;
+    background: #f5f5f5;
+    border: none;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.addBtn {
+    flex: 1;
+    padding: 0.85rem;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* Selector Overlays */
+.selectorOverlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: #fff;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    animation: slideUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+}
+
+.selectorHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.selectorHeader h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.backBtn {
+    background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #1a1a1a;
+}
+
+.closeBtnSmall {
+    background: none; border: none; font-size: 1.2rem; cursor: pointer; color: #666;
+}
+
+.searchBox {
+    padding: 1.25rem 1.5rem;
+    position: relative;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 2.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 0.85rem 1rem 0.85rem 2.5rem;
+    background: #f5f5f5;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #1a1a1a;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(0,0,0,0.05);
+}
+
+.selectorList {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.5rem 1rem;
+}
+
+.selectorItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.selectorItem:hover {
+    background: #fcfcfc;
+}
+
+.selectorItemLeft {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.arrowRight {
+    color: #ccc;
+    font-size: 1.2rem;
+}
+
+.setupContent {
+    flex: 1;
+    padding: 2rem 1.5rem;
+}
+
+.setupField label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: #1a1a1a;
+}
+
+.setupInput {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.setupHint {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.setupFooter {
+    padding: 1.5rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.saveBtnFull {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 40px;
+    background: #1a1a1a;
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.saveBtnFull:disabled {
+    background: #e5e5e5;
+    cursor: not-allowed;
+}
+
+.noResults {
+    padding: 3rem;
+    text-align: center;
+    color: #999;
+}

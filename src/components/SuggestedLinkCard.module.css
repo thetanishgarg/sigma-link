@@ -1,0 +1,85 @@
+.card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 12px;
+    margin-bottom: 0.75rem;
+}
+
+.thumbnail {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: #f3f3f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.thumbnailImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.platformBadge {
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.content {
+    flex: 1;
+}
+
+.title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #18191f;
+    margin-bottom: 2px;
+}
+
+.url {
+    font-size: 0.8rem;
+    color: #71717a;
+    word-break: break-all;
+}
+
+.addButton {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    color: #666;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.addButton:hover {
+    border-color: #7839EE;
+    color: #7839EE;
+}
+
+.addButton.added {
+    background: #7839EE;
+    border-color: #7839EE;
+    color: #fff;
+}

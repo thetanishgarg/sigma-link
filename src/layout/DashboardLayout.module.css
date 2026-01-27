@@ -1,0 +1,61 @@
+.layoutContainer {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.mainWrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-left: 220px;
+    /* Width of Sidebar */
+    height: 100vh;
+    overflow: hidden;
+}
+
+.headerFixed {
+    position: fixed;
+    top: 0;
+    left: 220px;
+    right: 0;
+    height: 90px;
+    /* Approximate height of TopBar with padding */
+    background: #000000;
+    z-index: 10;
+    border-bottom: 1px solid #1f2937;
+}
+
+.contentArea {
+    flex: 1;
+    overflow-y: auto;
+    margin-top: 90px;
+    /* Offset for fixed header */
+    height: calc(100vh - 90px);
+    background: #000000;
+}
+
+/* Ensuring inner content doesn't have duplicate sidebars/headers */
+:global(.dashboardContainer),
+:global(.analyticsPage),
+:global(.detailedAnalyticsContainer),
+:global(.qrPageContainer),
+:global(.shoutsContainer),
+:global(.monetizationContainer),
+:global(.leadsContainer),
+:global(.settingsContainer),
+:global(.upgradeContainer) {
+    display: block !important;
+    height: auto !important;
+    background: transparent !important;
+}
+
+/* Hide Sidebar and TopBar in pages when rendered inside layout */
+:global(.dashboardContainer)>aside,
+:global(.dashboardContainer)>.mainContent>.topBarWrapper,
+:global(.analyticsPage)>aside,
+:global(.analyticsPage)>.mainContent>header,
+:global(.analyticsPage)>.mainContent>.topBarWrapper {
+    display: none !important;
+}

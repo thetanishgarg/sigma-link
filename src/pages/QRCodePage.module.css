@@ -1,0 +1,185 @@
+.qrPageLayout {
+    padding: 0;
+}
+
+.contentWrapper {
+    display: flex;
+    padding: 3rem;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.customizerSection {
+    flex: 1;
+    max-width: 600px;
+}
+
+.customizerSection h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+    margin-bottom: 3rem;
+}
+
+.controlGroup {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.controlGroup h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #a1a1aa;
+}
+
+.colorInputs {
+    display: flex;
+    gap: 2rem;
+}
+
+.colorField {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.colorField label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.colorField input[type="color"] {
+    width: 60px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: none;
+}
+
+.toggleRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.switch input { display: none; }
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px; width: 18px;
+    left: 3px; bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider { background-color: #43E55E; }
+input:checked + .slider:before { transform: translateX(26px); }
+
+.uploadArea {
+    margin-top: 1.5rem;
+}
+
+.uploadBtn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f0f0f0;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.uploadBtn:hover {
+    background: #e5e5e5;
+}
+
+.downloadGroup {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.primaryBtn {
+    flex: 1;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 1.2rem;
+    border-radius: 16px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.secondaryBtn {
+    flex: 1;
+    background: #1a1a1a;
+    color: #ffffff;
+    border: 2px solid #1a1a1a;
+    padding: 1.2rem;
+    border-radius: 16px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.primaryBtn:active, .secondaryBtn:active {
+    transform: scale(0.98);
+}
+
+.previewSection {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 5rem;
+}
+
+.qrCard {
+    padding: 4rem;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.qrUrl {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+}

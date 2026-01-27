@@ -1,0 +1,26 @@
+.visualContainer {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profileCardWrapper {
+    z-index: 5;
+}
+
+.notificationWrapper {
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    z-index: 10;
+}
+
+.videoWrapper {
+    position: absolute;
+    bottom: 80px;
+    right: 60px;
+    z-index: 8;
+}

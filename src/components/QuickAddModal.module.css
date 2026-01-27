@@ -1,0 +1,110 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 32px;
+    width: 480px;
+    max-width: 90%;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a1a1a;
+}
+
+.closeBtn {
+    background: transparent;
+    border: none;
+    font-size: 2rem;
+    color: #666;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.optionsList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.optionItem {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem;
+    border-radius: 20px;
+    border: 1px solid #f0f0f0;
+    background: #fcfcfc;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.optionItem:hover {
+    border-color: #8129d9;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(129, 41, 217, 0.05);
+}
+
+.optionIcon {
+    font-size: 2rem;
+    width: 50px;
+    height: 50px;
+    background: #f5f5f5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.optionText {
+    flex: 1;
+}
+
+.optionLabel {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 0.25rem;
+}
+
+.optionSub {
+    font-size: 0.85rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.arrowIcon {
+    font-size: 1.2rem;
+    color: #ccc;
+    font-weight: 700;
+}
+
+.optionItem:hover .arrowIcon {
+    color: #8129d9;
+    transform: translateX(4px);
+    transition: all 0.2s;
+}

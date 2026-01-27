@@ -1,0 +1,911 @@
+.appearanceLayout {
+    padding: 2rem;
+}
+
+.contentWrapper {
+    display: flex;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.customizerSection {
+    flex: 1;
+    max-width: 680px;
+}
+
+.header {
+    margin-bottom: 1.5rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+}
+
+/* Tab Navigation */
+.tabNav {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    padding: 0.5rem;
+    background: #000;
+    border-radius: 16px;
+    overflow-x: auto;
+}
+
+.tabBtn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.25rem;
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #a1a1aa;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.tabBtn:hover {
+    background: rgba(255, 255, 255, 0.5);
+    color: #ffffff;
+}
+
+.tabBtn.activeTab {
+    background: #1a1a1a;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabIcon {
+    font-size: 1rem;
+}
+
+.tabName {
+    font-size: 0.85rem;
+}
+
+.tabContent {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section {
+    margin-bottom: 2.5rem;
+}
+
+.section h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.sectionHeader h3 {
+    margin-bottom: 0;
+}
+
+/* Theme Grid */
+.themeGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 1rem;
+}
+
+.themeCard {
+    cursor: pointer;
+    text-align: center;
+}
+
+.themePreview {
+    height: 120px;
+    border-radius: 12px;
+    border: 2px solid #333;
+    margin-bottom: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.previewPill {
+    width: 50px;
+    height: 10px;
+    border-radius: 8px;
+}
+
+.themeCard.active .themePreview {
+    border-color: #8129d9;
+    box-shadow: 0 0 0 2px #8129d9;
+}
+
+.themeName {
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Gradient Grid */
+.gradientGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 1rem;
+}
+
+.gradientCard {
+    height: 100px;
+    border-radius: 16px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0.75rem;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+.gradientCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.gradientCard.active {
+    border-color: #fff;
+    box-shadow: 0 0 0 2px #8129d9, 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.gradientName {
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Pattern Grid */
+.patternGrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.75rem;
+}
+
+.patternCard {
+    background: #1a1a1a;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.patternCard:hover {
+    border-color: #ccc;
+}
+
+.patternCard.active {
+    border-color: #8129d9;
+    background: #fdfaff;
+}
+
+.patternIcon {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.patternName {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #a1a1aa;
+}
+
+/* Control Box */
+.controlBox {
+    background: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.controlRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+}
+
+.controlRow:not(:last-child) {
+    border-bottom: 1px solid #333;
+}
+
+.controlRow label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.controlRow input[type="color"] {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    background: none;
+    cursor: pointer;
+}
+
+/* Slider Control */
+.sliderControl {
+    margin-top: 1rem;
+}
+
+.sliderControl label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+    color: #444;
+}
+
+.sliderControl input[type="range"] {
+    width: 100%;
+    height: 6px;
+    background: #e5e5e5;
+    border-radius: 3px;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+.sliderControl input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #8129d9;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(129, 41, 217, 0.3);
+}
+
+/* Button Grid */
+.buttonGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.buttonCard {
+    background: #1a1a1a;
+    padding: 1.25rem;
+    border-radius: 16px;
+    border: 2px solid #f0f0f0;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.buttonCard:hover {
+    border-color: #ddd;
+}
+
+.buttonCard.active {
+    border-color: #8129d9;
+}
+
+.btnPreview {
+    padding: 0.65rem;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.btnName {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #a1a1aa;
+}
+
+/* Toggle Options */
+.toggleOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.toggleOption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a1a1a;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    border: 1px solid #333;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.toggleOption.active {
+    border-color: #8129d9;
+    background: #fdfaff;
+}
+
+.toggleLabel {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.miniToggle {
+    width: 40px;
+    height: 22px;
+    background: #e5e5e5;
+    border-radius: 22px;
+    position: relative;
+    transition: all 0.2s;
+}
+
+.miniToggle.on {
+    background: #43E55E;
+}
+
+.miniKnob {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 16px;
+    height: 16px;
+    background: #1a1a1a;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.miniToggle.on .miniKnob {
+    left: calc(100% - 19px);
+}
+
+/* Font List */
+.fontList {
+    background: #1a1a1a;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.fontItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    border-bottom: 1px solid #333;
+    transition: background 0.2s;
+}
+
+.fontItem:hover {
+    background: #111;
+}
+
+.fontItem:last-child {
+    border-bottom: none;
+}
+
+.fontItem.active {
+    background: #fdfaff;
+    color: #8129d9;
+}
+
+.fontItem.active .fontSample {
+    color: #8129d9;
+}
+
+.fontSample {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.fontPreview {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+/* Icon Style Grid */
+.iconStyleGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.iconStyleCard {
+    background: #1a1a1a;
+    border: 2px solid #333;
+    border-radius: 14px;
+    padding: 1.25rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.iconStyleCard:hover {
+    border-color: #ccc;
+}
+
+.iconStyleCard.active {
+    border-color: #8129d9;
+    background: #fdfaff;
+}
+
+.iconStyleName {
+    display: block;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+}
+
+.iconStyleDesc {
+    font-size: 0.75rem;
+    color: #a1a1aa;
+}
+
+/* Shape Grid */
+.shapeGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.shapeCard {
+    background: #1a1a1a;
+    border: 2px solid #333;
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.shapeCard:hover {
+    border-color: #ccc;
+}
+
+.shapeCard.active {
+    border-color: #8129d9;
+    background: #fdfaff;
+}
+
+.shapePreview {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #8129d9, #ec4899);
+}
+
+.shapeName {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Layout Grid */
+.layoutGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.layoutCard {
+    background: #fcfcfc;
+    border: 2px solid #f0f0f0;
+    padding: 1.5rem;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.layoutCard:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.layoutCard.active {
+    border-color: #8129d9;
+    background: #1a1a1a;
+}
+
+.layoutIcon {
+    font-size: 1.5rem;
+}
+
+.layoutName {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* Toggle Switch */
+.brandingHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.toggleSwitch {
+    width: 50px;
+    height: 26px;
+    background: #e5e5e5;
+    border-radius: 26px;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.toggleOn {
+    background: #43E55E;
+}
+
+.toggleKnob {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    background: #1a1a1a;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.toggleOn .toggleKnob {
+    left: calc(100% - 23px);
+}
+
+.sectionDesc {
+    font-size: 0.9rem;
+    color: #a1a1aa;
+}
+
+.previewSection {
+    width: 320px;
+    position: sticky;
+    top: 2rem;
+    padding-top: 1rem;
+}
+
+/* Premium Badge */
+.premiumBadge {
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+/* Effect Grid */
+.effectGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.effectCard {
+    background: #1a1a1a;
+    border: 2px solid #333;
+    padding: 1.25rem;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.2, 0.4, 0, 1);
+    position: relative;
+}
+
+.effectCard:hover {
+    border-color: #8129d9;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.effectCard.active {
+    border-color: #8129d9;
+    background: #fdfaff;
+    box-shadow: 0 0 0 1px #8129d9;
+}
+
+.effectIcon {
+    font-size: 1.5rem;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    border-radius: 12px;
+}
+
+.effectDetails {
+    display: flex;
+    flex-direction: column;
+}
+
+.effectName {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #ffffff;
+}
+
+.effectDesc {
+    font-size: 0.75rem;
+    color: #a1a1aa;
+}
+
+.check {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #8129d9;
+    font-weight: 800;
+    font-size: 0.9rem;
+}
+
+/* Signature Effects */
+.signatureHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 2rem 0 1rem;
+    padding: 0.75rem 1.25rem;
+    background: linear-gradient(90deg, rgba(129, 41, 217, 0.1) 0%, transparent 100%);
+    border-radius: 12px;
+    border-left: 4px solid #8129d9;
+}
+
+.signatureTitle {
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: -0.01em;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.fireEmoji {
+    font-size: 1.25rem;
+    animation: flicker 1.5s infinite alternate;
+}
+
+@keyframes flicker {
+    0% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+.signatureCard {
+    background: linear-gradient(135deg, #fff 0%, #f9f6ff 100%);
+    border-color: rgba(129, 41, 217, 0.2);
+}
+
+.signatureCard.active {
+    background: linear-gradient(135deg, #fdfaff 0%, #f5eeff 100%);
+    border-color: #8129d9;
+    box-shadow: 0 10px 30px rgba(129, 41, 217, 0.15);
+}
+
+.signatureIcon {
+    background: linear-gradient(135deg, #8129d9 0%, #6219a8 100%);
+    color: #fff;
+}
+
+/* Identity Engine Card */
+.identityEngineCard {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    border-radius: 24px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.identityEngineCard::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 40%);
+    pointer-events: none;
+}
+
+.enginePreview {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+}
+
+.engineIcon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    animation: iconFloat 3s ease-in-out infinite;
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+}
+
+@keyframes iconFloat {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-3px) scale(1.03);
+    }
+}
+
+.enginePulse {
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    border: 2px solid rgba(139, 92, 246, 0.5);
+    animation: pulsing 2s ease-out infinite;
+}
+
+@keyframes pulsing {
+    0% {
+        transform: scale(0.8);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+.engineDetails {
+    flex: 1;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.engineHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.25rem;
+}
+
+.engineName {
+    font-size: 1.1rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #fff, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.flagshipBadge {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    color: #fff;
+    font-size: 0.6rem;
+    font-weight: 900;
+    padding: 2px 6px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.engineDesc {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.4;
+}
+
+.engineToggle {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.8);
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+}
+
+.engineToggle:hover {
+    background: rgba(139, 92, 246, 0.3);
+    border-color: rgba(139, 92, 246, 0.5);
+}
+
+.engineToggle.enabled {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    border-color: transparent;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .previewSection {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .tabNav {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .tabBtn {
+        padding: 0.6rem 1rem;
+    }
+
+    .tabName {
+        display: none;
+    }
+
+    .themeGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .buttonGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .patternGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .identityEngineCard {
+        flex-direction: column;
+        text-align: center;
+    }
+}

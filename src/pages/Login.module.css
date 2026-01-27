@@ -1,0 +1,88 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: var(--color-text);
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: var(--color-text);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--color-gray-600);
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.spacer {
+  height: 0.5rem;
+}
+
+.forgotPassword {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.forgotPassword a {
+  color: var(--color-text);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.signupFooter {
+  margin-top: 3rem;
+  font-size: 1rem;
+  text-align: center;
+  color: var(--color-gray-600);
+}
+
+.signupFooter a {
+  color: #5d3eff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signupFooter a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  margin-top: auto;
+}
+
+.footer a {
+  color: var(--color-gray-600);
+  text-decoration: none;
+  font-size: 0.8rem;
+}

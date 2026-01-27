@@ -1,0 +1,107 @@
+.chartWrapper {
+    background: #1a1a1a;
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border: 1px solid #333;
+}
+
+.chartHeader {
+    margin-bottom: 2rem;
+}
+
+.dateSelector {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #a1a1aa;
+    font-weight: 500;
+}
+
+.select {
+    border: 1px solid #333;
+    background: #252525;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+}
+
+.responsiveContainer {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.legendContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #333;
+}
+
+.legendItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: #a1a1aa;
+    font-weight: 500;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.line {
+    width: 14px;
+    height: 3px;
+    border-radius: 2px;
+}
+
+/* Custom Tooltip Styling */
+.customTooltip {
+    background: #252525;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid #444;
+    min-width: 200px;
+}
+
+.tooltipLabel {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #fff;
+    margin-bottom: 0.75rem;
+}
+
+.tooltipItems {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.tooltipItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.itemLabel {
+    flex: 1;
+    font-size: 0.8rem;
+    color: #ccc;
+    font-weight: 500;
+}
+
+.itemValue {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #fff;
+}

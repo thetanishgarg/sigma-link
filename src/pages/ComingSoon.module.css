@@ -1,0 +1,57 @@
+.comingSoonLayout {
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.contentWrapper {
+    max-width: 600px;
+    width: 100%;
+}
+
+.comingSoonCard {
+    background: #1a1a1a;
+    padding: 4rem;
+    border-radius: 32px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0f0f0;
+}
+
+.emoji {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+}
+
+.comingSoonCard h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.comingSoonCard p {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+}
+
+.notifyBtn {
+    background: #8129d9;
+    color: #fff;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(129, 41, 217, 0.2);
+    transition: transform 0.2s;
+}
+
+.notifyBtn:active {
+    transform: scale(0.98);
+}

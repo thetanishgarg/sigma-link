@@ -1,0 +1,386 @@
+.monetizationLayout {
+    padding: 0;
+}
+
+.contentWrapper {
+    padding: 2rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.comingSoonBanner {
+    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.comingSoonContent {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.comingSoonIcon {
+    font-size: 3rem;
+}
+
+.comingSoonContent h2 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.comingSoonContent p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+.aiPricingBtn {
+    padding: 0.75rem 1.5rem;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s;
+}
+
+.aiPricingBtn:hover {
+    background: #000;
+    transform: translateY(-2px);
+}
+
+.shimmer {
+    background: linear-gradient(90deg,
+            #1a1a1a 25%,
+            #333 50%,
+            #1a1a1a 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite linear;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.aiPricingInsight {
+    background: #2e1065;
+    border: 1px solid #e9d5ff;
+    padding: 2rem;
+    border-radius: 24px;
+    margin-bottom: 3rem;
+    animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.insightHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.aiBadge {
+    padding: 4px 10px;
+    background: #8129d9;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 900;
+    border-radius: 8px;
+    letter-spacing: 1px;
+}
+
+.closeInsight {
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    color: #999;
+    cursor: pointer;
+}
+
+.recommendation {
+    font-size: 1.25rem;
+    color: #ffffff;
+    margin-bottom: 0.75rem;
+}
+
+.recommendation strong {
+    color: #8129d9;
+}
+
+.reason {
+    color: #a1a1aa;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+.upsell {
+    background: #1a1a1a;
+    padding: 1rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border: 1px dashed #e9d5ff;
+    margin-bottom: 2rem;
+}
+
+.upsellBadge {
+    background: #43E55E;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 900;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.applyBtn {
+    width: 100%;
+    padding: 1rem;
+    background: #8129d9;
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.applyBtn:hover {
+    background: #6b21b6;
+    box-shadow: 0 4px 15px rgba(129, 41, 217, 0.2);
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+}
+
+.topCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.metricCard {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.metricLabel {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #a1a1aa;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.metricValue {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.tabsContainer {
+    background: #1a1a1a;
+    border-radius: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #333;
+    padding: 1rem 2rem 0;
+    gap: 2rem;
+}
+
+.tab {
+    padding: 1rem 0;
+    border: none;
+    background: transparent;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #a1a1aa;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.2s;
+}
+
+.tab.active {
+    color: #ffffff;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #43E55E;
+    border-radius: 3px 3px 0 0;
+}
+
+.tabContent {
+    padding: 2rem;
+}
+
+.overviewSection h3 {
+    margin-bottom: 1.5rem;
+}
+
+.transactionList {
+    display: flex;
+    flex-direction: column;
+}
+
+.transactionHeader {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr;
+    padding: 1rem;
+    background: #000;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #a1a1aa;
+    margin-bottom: 0.5rem;
+}
+
+.transactionRow {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr;
+    padding: 1.2rem 1rem;
+    border-bottom: 1px solid #333;
+    align-items: center;
+    font-weight: 600;
+}
+
+.tStatus {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    width: fit-content;
+}
+
+.completed {
+    background: #e8f9ed;
+    color: #28c76f;
+}
+
+.pending {
+    background: #fffbe6;
+    color: #faad14;
+}
+
+.addBtn {
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+
+.placeholder {
+    padding: 4rem;
+    text-align: center;
+    background: #fcfcfc;
+    border: 2px dashed #eee;
+    border-radius: 16px;
+    color: #999;
+}
+
+.toggleRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #333;
+    font-weight: 600;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: #43E55E;
+}
+
+input:checked+.slider:before {
+    transform: translateX(26px);
+}
