@@ -11,7 +11,7 @@ const Logo = () => {
         <path d="M12 12L4 6" stroke="#43E55E" strokeWidth="4" strokeLinecap="round" />
         <path d="M12 12L20 6" stroke="#43E55E" strokeWidth="4" strokeLinecap="round" />
       </svg>
-      <span className={styles.text}>Linktree</span>
+      <span className={styles.text}>Sigma.Link</span>
     </div>
   );
 };

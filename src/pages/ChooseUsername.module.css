@@ -11,20 +11,21 @@
 }
 
 .navRow {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 .backButton {
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    color: var(--color-gray-600); /* Use purple? Image says "Back" is purple */
-    color: var(--color-purple);
-    font-weight: 500;
-    font-size: 15px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: var(--color-gray-600);
+  /* Use purple? Image says "Back" is purple */
+  color: var(--color-gray-600);
+  font-weight: 500;
+  font-size: 15px;
 }
 
 .title {
@@ -49,60 +50,64 @@
 
 /* Custom Input Wrapper */
 .inputWrapper {
-    position: relative;
-    display: flex;
-    align-items: center;
-    width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
 }
 
 .prefix {
-    position: absolute;
-    left: 16px;
-    font-weight: 500;
-    color: var(--color-gray-600); /* Adjust color to match placeholder/text? */
-    color: #757575;
-    z-index: 1;
-    pointer-events: none;
-    font-size: 16px;
+  position: absolute;
+  left: 16px;
+  font-weight: 500;
+  color: var(--color-gray-600);
+  /* Adjust color to match placeholder/text? */
+  color: var(--color-gray-600);
+  z-index: 1;
+  pointer-events: none;
+  font-size: 16px;
 }
 
 .input {
   width: 100%;
-  padding: 16px 40px 16px 95px; /* Left padding space for prefix */
+  padding: 16px 40px 16px 95px;
+  /* Left padding space for prefix */
   background-color: var(--color-gray-100);
-  border: 2px solid transparent; /* Image has border? */
+  border: 2px solid transparent;
+  /* Image has border? */
   border-radius: var(--radius-md);
   font-family: var(--font-family-system);
   font-size: 16px;
-  color: var(--color-black);
+  color: var(--color-white);
   outline: none;
   transition: all 0.2s;
 }
 
 .input:focus {
-    background-color: white;
-    border-color: var(--color-black);
+  background-color: var(--color-gray-200);
+  border-color: var(--color-gray-600);
 }
 
 .input.success {
-    background-color: white;
-    border-color: #2D8523; /* Green */
+  background-color: var(--color-gray-200);
+  border-color: #2D8523;
+  /* Green */
 }
 
 .input.error {
-    background-color: white;
-    border-color: #D32F2F;
+  background-color: var(--color-gray-200);
+  border-color: #D32F2F;
 }
 
 .iconStatus {
-    position: absolute;
-    right: 16px;
-    display: flex;
-    align-items: center;
+  position: absolute;
+  right: 16px;
+  display: flex;
+  align-items: center;
 }
 
 .spacer {
-    height: 8px;
+  height: 8px;
 }
 
 .footer {
@@ -112,6 +117,6 @@
 }
 
 .footer a {
-    color: inherit;
+  color: inherit;
   text-decoration: none;
 }
