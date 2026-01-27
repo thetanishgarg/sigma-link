@@ -44,7 +44,7 @@ const Hero = () => {
                         </h1>
 
                         <p className="text-gray-400 text-lg mb-8 leading-relaxed">
-                            Join 3M+ creators and brands using Sigma.Link.
+                            Join 3M+ creators and brands using  Sigma.Link.
                             <br />
                             Add your links, share posts, send emails, and let AI
                             <br />

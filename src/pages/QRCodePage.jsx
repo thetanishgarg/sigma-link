@@ -62,7 +62,7 @@ const QRCodePage = () => {
             <div className={styles.contentWrapper}>
                 <div className={styles.customizerSection}>
                     <h1>My QR Code</h1>
-                    <p className={styles.subtitle}>Customize and download yourSigma.Link QR code.</p>
+                    <p className={styles.subtitle}>Customize and download your Sigma.Link QR code.</p>
 
                     <div className={styles.controlGroup}>
                         <h3>Colors</h3>

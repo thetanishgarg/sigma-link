@@ -21,7 +21,7 @@ const RECOMMENDED = [
 ];
 
 /**
- * SharePanel - Right-side slide-in panel for sharingSigma.Link.
+ * SharePanel - Right-side slide-in panel for sharing Sigma.Link.
  * Supports step-based navigation: home, socials, qr
  */
 const SharePanel = ({ isOpen, onClose, username }) => {
@@ -81,12 +81,12 @@ const SharePanel = ({ isOpen, onClose, username }) => {
                 {step === 'home' && (
                     <>
                         <header className={styles.header}>
-                            <h2>Share yourSigma.Link</h2>
+                            <h2>Share your Sigma.Link</h2>
                             <button className={styles.closeBtn} onClick={onClose}>×</button>
                         </header>
 
                         <p className={styles.subtitle}>
-                            Get more visitors by sharing yourSigma.Link everywhere.
+                            Get more visitors by sharing your Sigma.Link everywhere.
                         </p>
 
                         <nav className={styles.actionsList}>
@@ -98,7 +98,7 @@ const SharePanel = ({ isOpen, onClose, username }) => {
 
                             <button className={styles.actionItem}>
                                 <div className={styles.actionIcon} style={{ background: '#f0f0f0' }}>📤</div>
-                                <span className={styles.actionLabel}>Share mySigma.Link to...</span>
+                                <span className={styles.actionLabel}>Share my Sigma.Link to...</span>
                                 <span className={styles.chevron}>›</span>
                             </button>
 
@@ -106,7 +106,7 @@ const SharePanel = ({ isOpen, onClose, username }) => {
                                 <div className={styles.actionIcon} style={{ background: '#7c3aed' }}>
                                     <span style={{ color: '#fff' }}>▦</span>
                                 </div>
-                                <span className={styles.actionLabel}>MySigma.Link QR code</span>
+                                <span className={styles.actionLabel}>My Sigma.Link QR code</span>
                                 <span className={styles.chevron}>›</span>
                             </button>
 
@@ -120,7 +120,7 @@ const SharePanel = ({ isOpen, onClose, username }) => {
 
                             <button className={styles.actionItem} onClick={handleOpenLinktree}>
                                 <div className={styles.actionIcon} style={{ background: 'linear-gradient(135deg, #43e060, #2dc58b)' }}>🌐</div>
-                                <span className={styles.actionLabel}>Open mySigma.Link</span>
+                                <span className={styles.actionLabel}>Open my Sigma.Link</span>
                                 <span className={styles.externalIcon}>↗</span>
                             </button>
                         </nav>
@@ -141,12 +141,12 @@ const SharePanel = ({ isOpen, onClose, username }) => {
                     <>
                         <header className={styles.header}>
                             <button className={styles.backBtn} onClick={() => setStep('home')}>‹</button>
-                            <h2 className={styles.centerTitle}>AddSigma.Link to your socials</h2>
+                            <h2 className={styles.centerTitle}>Add Sigma.Link to your socials</h2>
                             <button className={styles.closeBtn} onClick={onClose}>×</button>
                         </header>
 
                         <p className={styles.subtitle}>
-                            Add yourSigma.Link URL to your social profiles for the world to easily find yourSigma.Link.
+                            Add your Sigma.Link URL to your social profiles for the world to easily find your Sigma.Link.
                         </p>
 
                         <div className={styles.socialGrid}>
@@ -194,7 +194,7 @@ const SharePanel = ({ isOpen, onClose, username }) => {
                         </header>
 
                         <p className={styles.subtitle}>
-                            Add yourSigma.Link to your Instagram profile. Simply copy yourSigma.Link URL, go to <strong>Edit Profile</strong>, and paste it into the <strong>Website</strong> field.
+                            Add your Sigma.Link to your Instagram profile. Simply copy your Sigma.Link URL, go to <strong>Edit Profile</strong>, and paste it into the <strong>Website</strong> field.
                         </p>
 
                         <div className={styles.previewContainer}>
@@ -246,7 +246,7 @@ const SharePanel = ({ isOpen, onClose, username }) => {
                         </header>
 
                         <p className={styles.subtitle}>
-                            Here is your uniqueSigma.Link QR code that will direct people to yourSigma.Link when scanned.
+                            Here is your unique Sigma.Link QR code that will direct people to your Sigma.Link when scanned.
                         </p>
 
                         <div className={styles.qrContainer}>

@@ -48,7 +48,7 @@ const PLATFORM_ICONS = {
 
 /**
  * Dashboard - Main product screen after onboarding
- * Users manage theirSigma.Link links here.
+ * Users manage their Sigma.Link links here.
  */
 // LinkItem Component defined outside to prevent re-renders
 const LinkItem = ({ link, onUpdate, onDelete, onEdit }) => {
@@ -87,13 +87,19 @@ const LinkItem = ({ link, onUpdate, onDelete, onEdit }) => {
                         onBlur={handleBlur}
                         placeholder="Link Title"
                     />
-                    <input
-                        className={styles.linkUrlInput}
-                        value={url}
-                        onChange={(e) => setUrl(e.target.value)}
-                        onBlur={handleBlur}
-                        placeholder="https://example.com"
-                    />
+                    {link.type !== 'lead_capture' && link.url !== 'https://newsletter.com' && link.url !== 'lead_capture' ? (
+                        <input
+                            className={styles.linkUrlInput}
+                            value={url}
+                            onChange={(e) => setUrl(e.target.value)}
+                            onBlur={handleBlur}
+                            placeholder="https://example.com"
+                        />
+                    ) : (
+                        <div style={{ padding: '0 1rem', fontSize: '0.85rem', color: '#666', fontStyle: 'italic', display: 'flex', alignItems: 'center' }}>
+                            Newsletter Form (Active)
+                        </div>
+                    )}
                 </div>
 
                 <div className={styles.linkControls}>

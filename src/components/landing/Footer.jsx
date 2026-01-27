@@ -60,7 +60,7 @@ const Footer = () => {
                             <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center font-bold text-black border border-gray-200">
                                 S
                             </div>
-                            <span className="text-xl font-bold tracking-tight text-white">Sigma.Link</span>
+                            <span className="text-xl font-bold tracking-tight text-white"> Sigma.Link</span>
                         </div>
                         <p className="text-gray-400 text-sm mb-6 max-w-xs">
                             The only link-in-bio you'll ever need. Connect your audience to all of your content with just one link.
@@ -99,7 +99,7 @@ const Footer = () => {
 
                 <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
                     <p className="text-gray-500 text-sm">
-                        © {new Date().getFullYear()} Sigma.Link. All rights reserved.
+                        © {new Date().getFullYear()}  Sigma.Link. All rights reserved.
                     </p>
                 </div>
             </div>

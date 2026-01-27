@@ -4,7 +4,7 @@ import styles from './Logo.module.css';
 const Logo = () => {
   return (
     <div className={styles.container}>
-      {/* SVG forSigma.Link Logo */}
+      {/* SVG for Sigma.Link Logo */}
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className={styles.icon}>
         {/* Simplified Tree Icon usually green */}
         <rect x="10" y="2" width="4" height="20" rx="1" fill="#43E55E" />

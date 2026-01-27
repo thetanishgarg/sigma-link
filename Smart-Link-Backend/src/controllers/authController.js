@@ -22,7 +22,7 @@ exports.register = async (req, res, next) => {
             user: user._id,
             slug: email.split('@')[0] + Math.floor(Math.random() * 1000), // Ensure unique slug
             title: profileTitle || name,
-            description: bio || "Welcome to mySigma.Link",
+            description: bio || "Welcome to my Sigma.Link",
             theme: {
                 backgroundType: 'color',
                 backgroundColor: '#ffffff',

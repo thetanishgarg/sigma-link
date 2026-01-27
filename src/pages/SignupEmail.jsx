@@ -79,7 +79,7 @@ const SignupEmail = () => {
             </header>
 
             <main className={styles.main}>
-                <h1 className={styles.title}>JoinSigma.Link</h1>
+                <h1 className={styles.title}>Join Sigma.Link</h1>
                 <p className={styles.subtitle}>Sign up for free!</p>
 
                 <div className={styles.form}>
@@ -113,7 +113,7 @@ const SignupEmail = () => {
                 </div>
 
                 <p className={styles.disclaimer}>
-                    By clicking <strong>Create account</strong>, you agree toSigma.Link's <a href="#">privacy notice</a>, <a href="#">T&Cs</a> and to receive offers, news and updates.
+                    By clicking <strong>Create account</strong>, you agree to Sigma.Link's <a href="#">privacy notice</a>, <a href="#">T&Cs</a> and to receive offers, news and updates.
                 </p>
 
                 <div className={styles.divider}>OR</div>

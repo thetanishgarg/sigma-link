@@ -48,7 +48,7 @@ const PremiumUpgrade = () => {
         <div className={styles.upgradeLayout}>
             <div className={styles.contentWrapper}>
                 <div className={styles.header}>
-                    <h1>Elevate yourSigma.Link</h1>
+                    <h1>Elevate your Sigma.Link</h1>
                     <p className={styles.subtitle}>Unlock advanced features, insights, and branding tools.</p>
                 </div>
 

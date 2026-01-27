@@ -125,7 +125,7 @@ const PublicProfile = () => {
     }, [slug]);
 
     const handleLinkClick = async (link) => {
-        if (link.type === 'lead_capture') return;
+        if (link.type === 'lead_capture' || link.url === 'https://newsletter.com' || link.url === 'lead_capture') return;
 
         try {
             await axiosClient.post(`/public/links/${link.id}/click`);
@@ -483,7 +483,7 @@ const PublicProfile = () => {
                                         whileTap={{ scale: 0.98 }}
                                         style={hasThumbnail ? {} : computedButtonStyle}
                                     >
-                                        {link.type === 'lead_capture' ? (
+                                        {link.type === 'lead_capture' || link.url === 'https://newsletter.com' || link.url === 'lead_capture' ? (
                                             <div className={styles.linkSimple} style={{ flexDirection: 'column', alignItems: 'stretch', gap: '0.75rem', padding: '1.5rem' }}>
                                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                                                     <div className={styles.linkIcon} style={{ background: config.bg }}>

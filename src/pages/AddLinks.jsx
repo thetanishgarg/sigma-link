@@ -79,7 +79,7 @@ const AddLinks = () => {
 
             <main className={styles.main}>
                 <h1 className={styles.title}>Add your links</h1>
-                <p className={styles.subtitle}>Complete the fields below to add your content to your newSigma.Link.</p>
+                <p className={styles.subtitle}>Complete the fields below to add your content to your new Sigma.Link.</p>
 
                 {/* Dynamic Platform Inputs - Only show if platforms were selected */}
                 {selectedPlatforms.length > 0 && (

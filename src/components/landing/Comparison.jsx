@@ -2,7 +2,7 @@ const comparisonItems = [
     {
         icon: '📱',
         name: 'Mobile-first Link-in-bio page',
-        description: 'ReplacesSigma.Link, Beacons',
+        description: 'Replaces Sigma.Link, Beacons',
         price: '$15'
     },
     {

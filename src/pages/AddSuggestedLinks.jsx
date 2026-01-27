@@ -109,7 +109,7 @@ const AddSuggestedLinks = () => {
                         onClick={handleBuildLinktree}
                         style={{ backgroundColor: '#7839EE', color: 'white' }}
                     >
-                        Build mySigma.Link
+                        Build my Sigma.Link
                     </Button>
                 </div>
             </footer>

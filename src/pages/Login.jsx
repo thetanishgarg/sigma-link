@@ -54,7 +54,7 @@ const Login = () => {
       </header>
 
       <h1 className={styles.title}>Welcome back!</h1>
-      <p className={styles.subtitle}>Log in to yourSigma.Link.</p>
+      <p className={styles.subtitle}>Log in to your Sigma.Link.</p>
 
       <div className={styles.form}>
         <InputField

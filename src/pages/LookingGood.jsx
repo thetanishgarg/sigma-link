@@ -163,7 +163,7 @@ const LookingGood = () => {
             <main className={styles.main}>
                 <h1 className={styles.title}>Looking good!</h1>
                 <p className={styles.subtitle}>
-                    YourSigma.Link is off to a great start.<br />
+                    Your Sigma.Link is off to a great start.<br />
                     Continue building to make it even better.
                 </p>
 

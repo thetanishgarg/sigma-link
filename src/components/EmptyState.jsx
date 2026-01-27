@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const EmptyState = ({ onAddLink }) => {
     return (
-        <motion.div 
+        <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
@@ -20,27 +20,27 @@ const EmptyState = ({ onAddLink }) => {
                 margin: '2rem 0'
             }}
         >
-            <motion.div 
+            <motion.div
                 animate={{ y: [0, -10, 0] }}
                 transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
                 style={{ fontSize: '4rem', marginBottom: '1.5rem', opacity: 0.8 }}
             >
                 🌱
             </motion.div>
-            
-            <h3 style={{ 
-                margin: '0 0 0.5rem 0', 
-                fontSize: '1.25rem', 
-                fontWeight: '700', 
-                color: '#1a1a1a' 
+
+            <h3 style={{
+                margin: '0 0 0.5rem 0',
+                fontSize: '1.25rem',
+                fontWeight: '700',
+                color: '#1a1a1a'
             }}>
-                Start growing your Sigma.Link
+                Start growing your  Sigma.Link
             </h3>
-            
-            <p style={{ 
-                margin: '0 0 2rem 0', 
-                fontSize: '0.95rem', 
-                color: '#666', 
+
+            <p style={{
+                margin: '0 0 2rem 0',
+                fontSize: '0.95rem',
+                color: '#666',
                 maxWidth: '300px',
                 lineHeight: '1.5'
             }}>

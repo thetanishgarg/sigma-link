@@ -22,7 +22,7 @@ const TopBar = ({ username, onShareClick }) => {
             <div className={styles.topBarContainer}>
                 <div className={styles.liveStatus}>
                     <span>🔥</span>
-                    <span>YourSigma.Link is live:</span>
+                    <span>Your Sigma.Link is live:</span>
                     <a href={fullUrl} target="_blank" rel="noopener noreferrer" className={styles.liveLink}>
                         {linktreeUrl}
                     </a>
@@ -30,7 +30,7 @@ const TopBar = ({ username, onShareClick }) => {
 
                 <div className={styles.actions}>
                     <button className={styles.copyButton} onClick={handleCopy}>
-                        {copied ? '✓ Copied!' : 'Copy yourSigma.Link URL'}
+                        {copied ? '✓ Copied!' : 'Copy your Sigma.Link URL'}
                     </button>
                     <div className={styles.iconButtons}>
                         <button className={styles.iconButton}>

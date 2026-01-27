@@ -161,7 +161,7 @@ const SocialIconsModal = ({ isOpen, onClose, socialIcons = [], onSave, currentPo
 
                 <div className={styles.scrollContent}>
                     <div className={styles.intro}>
-                        <p>Add your social profiles, email and more as linked icons on yourSigma.Link.</p>
+                        <p>Add your social profiles, email and more as linked icons on your Sigma.Link.</p>
                     </div>
 
                     <div className={styles.iconsList}>

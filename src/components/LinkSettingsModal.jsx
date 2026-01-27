@@ -17,15 +17,15 @@ const LinkSettingsModal = ({ isOpen, onClose, link, onSave, onAddThumbnail }) =>
     const getIntegrationDescription = (platformId) => {
         switch (platformId) {
             case 'calendly':
-                return 'Calendly lets visitors book appointments with you directly from yourSigma.Link.';
+                return 'Calendly lets visitors book appointments with you directly from your Sigma.Link.';
             case 'youtube':
-                return 'YouTube lets visitors watch your videos directly on yourSigma.Link.';
+                return 'YouTube lets visitors watch your videos directly on your Sigma.Link.';
             case 'instagram':
-                return 'Instagram lets visitors see your latest posts on yourSigma.Link.';
+                return 'Instagram lets visitors see your latest posts on your Sigma.Link.';
             case 'spotify':
-                return 'Spotify lets visitors listen to your music or podcasts on yourSigma.Link.';
+                return 'Spotify lets visitors listen to your music or podcasts on your Sigma.Link.';
             default:
-                return 'This integration lets visitors interact with your content directly on yourSigma.Link.';
+                return 'This integration lets visitors interact with your content directly on your Sigma.Link.';
         }
     };
 
@@ -93,7 +93,7 @@ const LinkSettingsModal = ({ isOpen, onClose, link, onSave, onAddThumbnail }) =>
                                             <div className={styles.customRadio}></div>
                                         </div>
                                         <div className={styles.optionText}>
-                                            <span className={styles.radioLabel}>Embed on yourSigma.Link</span>
+                                            <span className={styles.radioLabel}>Embed on your Sigma.Link</span>
                                         </div>
                                     </label>
                                 </div>

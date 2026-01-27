@@ -3,7 +3,7 @@ import styles from './ShareLinktreeModal.module.css';
 
 // Social share options
 const SHARE_OPTIONS = [
-    { id: 'copy', icon: '🔗', label: 'CopySigma.Link' },
+    { id: 'copy', icon: '🔗', label: 'Copy Sigma.Link' },
     { id: 'twitter', icon: '𝕏', label: 'X' },
     { id: 'facebook', icon: 'f', label: 'Facebook', color: '#1877F2' },
     { id: 'whatsapp', icon: '📱', label: 'WhatsApp', color: '#25D366' },
@@ -21,7 +21,7 @@ const AVATAR_GRADIENTS = {
 };
 
 /**
- * ShareLinktreeModal - Centered modal for sharing aSigma.Link profile.
+ * ShareLinktreeModal - Centered modal for sharing a Sigma.Link profile.
  */
 const ShareLinktreeModal = ({ isOpen, onClose, userData }) => {
     const [copied, setCopied] = useState(false);
@@ -61,7 +61,7 @@ const ShareLinktreeModal = ({ isOpen, onClose, userData }) => {
 
     const handleShare = (platform) => {
         const encodedUrl = encodeURIComponent(linktreeUrl);
-        const text = encodeURIComponent(`Check out ${profileTitle}'sSigma.Link!`);
+        const text = encodeURIComponent(`Check out ${profileTitle}'s Sigma.Link!`);
 
         const shareUrls = {
             twitter: `https://twitter.com/intent/tweet?url=${encodedUrl}&text=${text}`,
@@ -91,7 +91,7 @@ const ShareLinktreeModal = ({ isOpen, onClose, userData }) => {
             <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
                 <header className={styles.header}>
                     <span></span>
-                    <h2>ShareSigma.Link</h2>
+                    <h2>Share Sigma.Link</h2>
                     <button className={styles.closeBtn} onClick={onClose}>×</button>
                 </header>
 
@@ -129,8 +129,8 @@ const ShareLinktreeModal = ({ isOpen, onClose, userData }) => {
 
                 {/* Promo Section */}
                 <div className={styles.promoSection}>
-                    <h4>Join {username} onSigma.Link</h4>
-                    <p>Get your own freeSigma.Link. The only link in bio trusted by 50M+ people.</p>
+                    <h4>Join {username} on Sigma.Link</h4>
+                    <p>Get your own free Sigma.Link. The only link in bio trusted by 50M+ people.</p>
 
                     <div className={styles.ctaButtons}>
                         <button className={styles.primaryBtn}>Sign up free</button>
@@ -140,7 +140,7 @@ const ShareLinktreeModal = ({ isOpen, onClose, userData }) => {
 
                 {/* Footer */}
                 <div className={styles.footer}>
-                    <button className={styles.reportBtn}>🚩 ReportSigma.Link</button>
+                    <button className={styles.reportBtn}>🚩 Report Sigma.Link</button>
                 </div>
             </div>
         </div>
