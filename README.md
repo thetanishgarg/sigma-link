@@ -44,7 +44,7 @@ Built with a high-performance MERN stack:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/tnshgarg/sigma.link.git
+    git clone https://github.com/thetanishgarg/sigma-link.git
     ```
 
 2.  **Install dependencies (Root & Backend):**
